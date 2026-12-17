@@ -1,0 +1,11 @@
+metoda,pouzdano_pesq_stoi,pesq_mean,stoi_mean,n,napomena
+audioseal,False,4.211609184741974,0.9853094132406013,12,"NIJE govor (muzika/pevanje/okolina) - PESQ/STOI NISU pouzdana ocena kvaliteta, samo informativno"
+audioseal,True,4.144284915924072,0.9956586655081248,5,govor - PESQ/STOI validirani/pouzdani
+aware,False,4.506249864896138,0.9310913310420658,12,"NIJE govor (muzika/pevanje/okolina) - PESQ/STOI NISU pouzdana ocena kvaliteta, samo informativno"
+aware,True,3.665566873550415,0.9869534041066587,5,govor - PESQ/STOI validirani/pouzdani
+timbre,False,,0.9401473044305857,0,"NIJE govor (muzika/pevanje/okolina) - PESQ/STOI NISU pouzdana ocena kvaliteta, samo informativno"
+timbre,True,,0.986674885476676,0,govor - PESQ/STOI validirani/pouzdani
+wavmark,False,4.379011670748393,0.9823937212977447,12,"NIJE govor (muzika/pevanje/okolina) - PESQ/STOI NISU pouzdana ocena kvaliteta, samo informativno"
+wavmark,True,3.8168023109436033,0.9855991164862996,5,govor - PESQ/STOI validirani/pouzdani
+wmcodec,False,,0.5978891655723564,0,"NIJE govor (muzika/pevanje/okolina) - PESQ/STOI NISU pouzdana ocena kvaliteta, samo informativno"
+wmcodec,True,,0.953926842785077,0,govor - PESQ/STOI validirani/pouzdani

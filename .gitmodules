@@ -1,0 +1,15 @@
+[submodule "aware"]
+	path = aware
+	url = https://github.com/deepmark/aware.git
+[submodule "audioseal"]
+	path = audioseal
+	url = https://github.com/facebookresearch/audioseal.git
+[submodule "wavmark"]
+	path = wavmark
+	url = https://github.com/wavmark/wavmark.git
+[submodule "TimbreWatermarking"]
+	path = TimbreWatermarking
+	url = https://github.com/TimbreWatermarking/TimbreWatermarking.git
+[submodule "WMCodec"]
+	path = WMCodec
+	url = https://github.com/zjzser/WMCodec.git

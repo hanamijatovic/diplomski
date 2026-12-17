@@ -1,0 +1,17 @@
+# Zavisnosti koriscene za korake 0 i 1 (priprema + osobine).
+# Ovo NIJE posebno virtuelno okruzenje (envs/obrada/.venv jos ne postoji) -
+# koriscen je postojeci globalni Python 3.12.5 interpreter na masini na
+# kojoj je projekat razvijen. Verzije ispod su stvarno instalirane verzije u
+# tom okruzenju (decembar 2026), zabelezene radi ponovljivosti.
+#
+# Preporuka za nastavak rada: formalizovati ovo kao envs/obrada/.venv
+# ("python -m venv envs/obrada/.venv" pa "pip install -r requirements-obrada.txt")
+# umesto oslanjanja na globalni interpreter.
+
+numpy==2.0.2
+scipy==1.14.1
+soundfile==0.13.1
+librosa==0.11.0
+pandas==2.2.3
+matplotlib==3.10.0
+pytest==9.2.0

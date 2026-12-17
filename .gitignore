@@ -1,0 +1,11 @@
+envs/
+audio_data/
+projekat/rezultati/priprema/
+projekat/rezultati/oznaceni/
+projekat/rezultati/napadnuti/
+projekat/rezultati/ciste_kontrole/
+projekat/rezultati/logovi/
+projekat/__pycache__/
+projekat/**/__pycache__/
+projekat/.pytest_cache/
+*.pyc
